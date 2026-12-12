@@ -1,1 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Marina Santos | Pediatria Particular em Porto Velho - RO</title>
+  <meta name="description" content="Consultório particular de Pediatria da Dra. Marina Santos em Porto Velho (RO). CRM-RO 7463 | RQE 2833." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #F6F4EF;
+      --bg-card: #FFFFFF;
+      --bg-soft: #EEF4F0;
+      --primary: #2F6F5E;
+      --primary-hover: #245749;
+      --text-main: #1F2D29;
+      --text-muted: #5B6B65;
+      --border: #E3EAE5;
+      --shadow-sm: 0 4px 16px rgba(31, 45, 41, 0.06);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #EDF3EF 0%, var(--bg-page) 50%);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 32px 20px 60px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 28px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--bg-soft);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-family: 'Nunito', sans-serif; font-size: 32px; font-weight: 800; margin-bottom: 6px; }
+    .reg { font-size: 14px; font-weight: 600; color: var(--text-muted); margin-bottom: 16px; }
+    .lead { font-size: 16px; max-width: 580px; margin: 0 auto 24px; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn-main {
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: var(--radius-md);
+    }
+    .btn-main:hover { background: var(--primary-hover); }
+    .btn-ghost {
+      background: var(--bg-soft);
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card h2 { font-family: 'Nunito', sans-serif; font-size: 17px; font-weight: 800; margin-bottom: 8px; color: var(--primary); }
+    .card p { font-size: 14px; color: var(--text-muted); }
+    footer { text-align: center; font-size: 12.5px; color: var(--text-muted); padding-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <span class="pill">Atendimento Particular • Porto Velho - RO</span>
+      <h1>Dra. Marina Santos</h1>
+      <p class="reg">Médica Pediatra • CRM-RO 7463 • RQE 2833</p>
+      <p class="lead">
+        Cuidado pediátrico acolhedor, sem pressa e baseado em evidências — acompanhando sua família do pré-natal à adolescência, com emissão de nota fiscal para reembolso.
+      </p>
+      <div class="actions">
+        <a class="btn-main" href="./bio/">Acessar Painel de Agendamento (/bio)</a>
+        <a class="btn-ghost" href="#servicos">Ver Atendimentos</a>
+      </div>
+    </section>
+
+    <section id="servicos" class="grid">
+      <div class="card">
+        <h2>Puericultura</h2>
+        <p>Acompanhamento de rotina do crescimento, desenvolvimento, sono e calendário vacinal.</p>
+      </div>
+      <div class="card">
+        <h2>Consultas de Urgência</h2>
+        <p>Avaliação ágil no consultório para febre, viroses, tosse e quadros agudos.</p>
+      </div>
+      <div class="card">
+        <h2>Pré-natal Pediátrico</h2>
+        <p>Encontro para gestantes sobre parto, primeiros cuidados e preparo para amamentação.</p>
+      </div>
+      <div class="card">
+        <h2>Amamentação e IA</h2>
+        <p>Orientação prática e acolhedora em aleitamento materno e introdução alimentar.</p>
+      </div>
+    </section>
+
+    <footer>
+      Dra. Marina Santos • Médica Pediatra • CRM-RO 7463 • RQE 2833 • Porto Velho - RO<br />
+      Informações em conformidade com a Resolução CFM nº 2.336/2023.
+    </footer>
+  </div>
+</body>
+</html>
 
